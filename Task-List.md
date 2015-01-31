@@ -1,16 +1,20 @@
 If you complete a task, write (Completed by: name) after the task on the same line.
 If you are currently working on something write (In Progress: Name)
 Back-end
-* 
+* Create ingredient object.
 
 User Interface
 * Determine colour scheme.
 * Design page flow, list of pages and look of each page.
-* 
+* Create home page.
+* Create three main middle section pages.
+* Create final page.
+* Create
 
 Files
 * Figure out how many unique colours are necessary, create background layer for each.
 * Create drink glass pictures.
 * Create 2:1 ratio logo picture.
 * Create HD changed gradient glass logo.
+* Edit recipe file to contain colour codes for each ingredient.
 

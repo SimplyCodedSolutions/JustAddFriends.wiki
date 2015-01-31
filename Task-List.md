@@ -6,7 +6,7 @@ Back-end
 User Interface
 * Determine colour scheme.
 * Design page flow, list of pages and look of each page.
-* Create home page.
+* Create home page. - (In Progress: Chris)
 * Create three main middle section pages.
 * Create final page.
 * Create

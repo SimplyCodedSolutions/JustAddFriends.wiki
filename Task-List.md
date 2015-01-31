@@ -9,7 +9,7 @@ User Interface
 * 
 
 Files
-* Figure out how many unique colours are necessary, create background picture for each.
+* Figure out how many unique colours are necessary, create background layer for each.
 * Create drink glass pictures.
 * Create 2:1 ratio logo picture.
 * Create HD changed gradient glass logo.

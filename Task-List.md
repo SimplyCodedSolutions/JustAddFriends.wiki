@@ -1,7 +1,7 @@
 If you complete a task, write (Completed by: name) after the task on the same line.
 If you are currently working on something write (In Progress: Name)
 Back-end
-* Create ingredient object.
+* Create ingredient object. (In Progress: Eric)
 
 User Interface
 * Determine colour scheme.

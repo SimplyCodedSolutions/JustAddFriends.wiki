@@ -3,6 +3,8 @@ If you are currently working on something write (In Progress: Name)
 Back-end
 * Create ingredient object. (In Progress: Eric)
 * Figure out how to utilize the Facebook API for sign-in, etc.
+* Figure out how to check Google for location data.
+
 
 User Interface
 * Determine colour scheme.

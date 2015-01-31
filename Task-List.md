@@ -10,7 +10,6 @@ User Interface
 * Create home page. - (In Progress: Chris)
 * Create three main middle section pages.
 * Create final page.
-* Create
 
 Files
 * Figure out how many unique colours are necessary, create background layer for each.    (In Progress: Spencer)

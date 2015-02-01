@@ -1,7 +1,7 @@
 If you complete a task, write (Completed by: name) after the task on the same line.
 If you are currently working on something write (In Progress: Name)
 Back-end
-* Create ingredient object. (In Progress: Eric)
+* Create ingredient object.
 * Figure out how to utilize the Facebook API for sign-in, etc.
 * Figure out how to check Google for location data.
 
@@ -9,7 +9,7 @@ Back-end
 User Interface
 * Determine colour scheme.
 * Design page flow, list of pages and look of each page.
-* Create home page. - (In Progress: Chris)
+* Create home page.
 * Create three main middle section pages.
 * Create final page.
 
@@ -20,3 +20,5 @@ Files
 * Create HD changed gradient glass logo.                                                 
 * Edit recipe file to contain colour codes for each ingredient.                          
 
+Miscellaneous
+* Complete Spectrum application (Feb 4th) (In Progress: Chris, Eric)

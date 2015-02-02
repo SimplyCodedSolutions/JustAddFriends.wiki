@@ -2,6 +2,6 @@
 
 12-MAR-2015 --> Beta Release
 
-19-MAR-2015 --> Website Launch
+15-MAR-2015 --> Website Launch
 
 22-MAR-2015 --> Full Release

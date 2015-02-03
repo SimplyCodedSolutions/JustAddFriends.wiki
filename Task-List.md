@@ -5,14 +5,20 @@ Back-end
 * Create ingredient object. (Completed by: Eric) (Partially Tested)
 * Figure out how to utilize the Facebook API for sign-in, etc.
 * Figure out how to check Google for location data.
-
+* Figure out how to make custom buttons, implement one to be used.
 
 User Interface
 * Determine colour scheme.
 * Design page flow, list of pages and look of each page.
 * Create home page.
 * Create three main middle section pages.
+* Create recipes pages.
+* Create taxis page.
+* Create homeInfo page.
+* Create clubs page.
+* Create anti-hangover page.
 * Create final page.
+* Polish off all pages, create "good copies".
 
 Files
 * Figure out how many unique colours are necessary, create background layer for each.    (Completed by: Spencer)

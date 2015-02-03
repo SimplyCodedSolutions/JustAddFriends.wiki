@@ -14,7 +14,7 @@ Eric Le Fort - Eric has a very strong background in Java programming. This is es
 
 Chris McDonald - Chris is strong in the area of Marketing and Business, while studying Software Engineering. Chris also has experience with XML programming which is the user interface language for Android applications.
 
-Spencer Deevy - Spencer will be responsible for all design for what the user will interact with. …
+Spencer Deevy - Spencer has excellent graphical design skills, and has some experience with android application development. To utilize his skills to the greatest benefit of the company, Spencer will be responsible for the design and implementation of the graphical user interface, as well as producing various visuals to be used by the application.
 
 
 ## The Problem

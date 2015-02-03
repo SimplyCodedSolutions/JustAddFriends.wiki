@@ -10,6 +10,7 @@ Back-end
 User Interface
 * Determine colour scheme.
 * Design page flow, list of pages and look of each page.
+* Choose fonts.
 * Create home page.
 * Create three main middle section pages.
 * Create recipes pages.

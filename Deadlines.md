@@ -1,4 +1,4 @@
-4-FEB-2015 --> Application Deadline
+4-FEB-2015 --> Application Deadline ✓
 
 24-FEB-2015 --> Alpha Release
 

@@ -22,11 +22,7 @@ User Interface
 * Polish off all pages, create "good copies".
 
 Files
-* Figure out how many unique colours are necessary, create background layer for each.    (Completed by: Spencer)
 * Create drink glass pictures.     (In Progress: Spencer)                                                           
 * Create 2:1 ratio logo picture.                                                        
 * Create HD changed gradient glass logo.                                                 
 * Edit recipe file to contain colour codes for each ingredient.                          
-
-Miscellaneous
-* Complete Spectrum application (Feb 4th) (In Progress: Chris)

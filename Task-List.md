@@ -22,6 +22,5 @@ User Interface
 * Polish off all pages, create "good copies".
 
 Files
-* Create drink glass pictures.                                                          
-* Create 2:1 ratio logo picture.(In Progress: Spencer)                                                
-* Edit recipe file to contain colour codes for each ingredient.                          
+* Create drink glass pictures.                                                                                                         
+* Edit recipe file to contain colour codes for each ingredient.(In Progress: Spencer)                           

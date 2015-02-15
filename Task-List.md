@@ -22,4 +22,5 @@ User Interface
 * Polish off all pages, create "good copies".
 
 Files
-* Create drink glass pictures.(In Progress: Spencer)                                                                                                                                  
+* Create drink glass pictures.(In Progress: Spencer) 
+* Create new colour images for modified colour list                                                                                                                                 
